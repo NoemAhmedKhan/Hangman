@@ -1,0 +1,85 @@
+{
+  "Fruits": [
+    "BANANA",
+    "ORANGE",
+    "GRAPES",
+    "PAPAYA",
+    "GUAVAS",
+    "TOMATO"
+  ],
+  "Vegetables": [
+    "CARROT",
+    "ONIONS",
+    "PEPPER",
+    "RADISH",
+    "PICKLE",
+    "POTATO",
+    "TURNIP"
+  ],
+  "Eatable": [
+    "BREAD",
+    "BUTTER",
+    "CHEESE",
+    "NOODLE",
+    "SAMOSA",
+    "TOAST",
+    "MUFFIN",
+    "DONUTS"
+  ],
+  "Drinkable": [
+    "COFFEE",
+    "SPRITE",
+    "REDTEA",
+    "KAHWAH",
+    "JUICES"
+  ],
+  "DryFruits": [
+    "ALMOND",
+    "CASHEW",
+    "RAISIN",
+    "WALNUT"
+  ],
+  "Cloth": [
+    "SHORTS",
+    "ABAYA",
+    "CLOAK",
+    "JACKET",
+    "HOODIE",
+    "TSHIRT",
+    "JUMPER",
+    "SWEATS",
+    "GOWNED",
+    "JERSEY"
+  ],
+  "Object": [
+    "MIRROR",
+    "BOTTLE",
+    "WALLET",
+    "PILLOW",
+    "MOBILE",
+    "REMOTE",
+    "LAPTOP",
+    "HELMET",
+    "CAMERA",
+    "DRAWER",
+    "BASKET",
+    "SWITCH",
+    "GUITAR",
+    "HANDLE",
+    "WINDOW",
+    "SOCKET",
+    "BUCKET",
+    "HANGER",
+    "BUTTON",
+    "MOBILE",
+    "MARKER",
+    "ERASER",
+    "STAPLE",
+    "TISSUE",
+    "SHEETS",
+    "PENCIL",
+    "FOLDER",
+    "BOXERS",
+    "OUTLET"
+  ]
+}

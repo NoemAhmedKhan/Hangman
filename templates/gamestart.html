@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/gamestart.css">
+    <title>Hangman</title>
+</head>
+
+<body>
+    <main id="game-layout">
+        <header id="header">
+            <h1> Hangman </h1>
+        </header>
+
+        <section id="game-area">
+            <div id="letters">
+                <div id="hint"></div>
+                <div id="blanks">
+                    <span>_</span>
+                    <span>_</span>
+                    <span>_</span>
+                    <span>_</span>
+                    <span>_</span>
+                    <span>_</span>
+                </div>
+           </div>
+
+            <svg id="draw-hangman">
+                <!-- Hanging Stand Left Line -->
+                <line class="hangman-line" x1="40" y1="450" x2="80" y2="400" />
+                <!-- Hanging Stand Right Line -->
+                <line class="hangman-line" x1="80" y1="400" x2="120" y2="450" />
+                <!-- Hanging Stand Straight Vertical Line -->
+                <line class="hangman-line" x1="80" y1="400" x2="80" y2="60" />
+                <!-- Hanging Stand Straight Horizontal Line -->
+                <line class="hangman-line" x1="80" y1="60" x2="300" y2="60" />
+                <!-- Hanging Rope Vertical Line -->
+                <line class="hangman-line" x1="230" y1="60" x2="230" y2="120" />
+
+                <!-- Head Of Hanging Man -->
+                <circle id="head" class="hangman-circle" cx="230" cy="140" r="30" />
+                <!-- Body Of Hanging Man -->
+                <line id="body" class="hangman-line" x1="230" y1="170" x2="230" y2="270" />
+                <!-- Left Hand Of Hanging Man -->
+                <line id="left-arm" class="hangman-line" x1="230" y1="200" x2="180" y2="230" />
+                <!-- Right Hand Of Hanging Man -->
+                <line id="right-arm" class="hangman-line" x1="230" y1="200" x2="280" y2="230" />
+                <!-- Left Leg Of Hanging Man -->
+                <line id="left-leg" class="hangman-line" x1="230" y1="270" x2="180" y2="300" />
+                <!-- Right Leg Of Hanging Man -->
+                <line id="right-leg" class="hangman-line" x1="230" y1="270" x2="280" y2="300" />
+            </svg>
+        </section>
+
+        <footer id="keyboard">
+            <div class="keyboard-row">
+                <button type="button">Q</button>
+                <button type="button">W</button>
+                <button type="button">E</button>
+                <button type="button">R</button>
+                <button type="button">T</button>
+                <button type="button">Y</button>
+                <button type="button">U</button>
+                <button type="button">I</button>
+                <button type="button">O</button>
+                <button type="button">P</button>
+            </div>
+
+            <div class="keyboard-row">
+                <button type="button">A</button>
+                <button type="button">S</button>
+                <button type="button">D</button>
+                <button type="button">F</button>
+                <button type="button">G</button>
+                <button type="button">H</button>
+                <button type="button">J</button>
+                <button type="button">K</button>
+                <button type="button">L</button>
+            </div>
+
+            <div class="keyboard-row">
+                <button type="button">Z</button>
+                <button type="button">X</button>
+                <button type="button">C</button>
+                <button type="button">V</button>
+                <button type="button">B</button>
+                <button type="button">N</button>
+                <button type="button">M</button>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>
+
+<script defer src="../static/controller.js"></script>

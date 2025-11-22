@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/gameover.css">
+    <title>Hangman</title>
+</head>
+<body>
+    <!-- GAME OVER -->
+    <div id="main">
+        <h2 id="heading"> Game Over </h2>
+        <div id="game-over">
+            {{ message }}
+        </div>
+        <div id="icons-div">
+            <a href="/gamestart"> <img src="{{ url_for('static', filename='icons/reload.svg') }}" alt="replay" id="replay"> </a>
+            <a href="/"> <img src="{{ url_for('static', filename='icons/home.svg') }}" alt="home" id="home"> </a>
+        </div>
+    </div>
+</body>
+</html>
